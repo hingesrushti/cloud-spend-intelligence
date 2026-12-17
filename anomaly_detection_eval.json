@@ -1,0 +1,44 @@
+{
+  "ground_truth_anomalies": 6,
+  "detected": 6,
+  "recall": 1.0,
+  "incidents_total": 17,
+  "incidents_suppressed_planned_change": 4,
+  "open_incidents": 13,
+  "precision_open_incidents": 0.462,
+  "material_open_incidents": 6,
+  "precision_material_open_incidents": 1.0,
+  "median_detection_lag_days": 0.0,
+  "per_anomaly": [
+    {
+      "anomaly_id": "GT-01",
+      "detected": true,
+      "detection_lag_days": 0
+    },
+    {
+      "anomaly_id": "GT-02",
+      "detected": true,
+      "detection_lag_days": 0
+    },
+    {
+      "anomaly_id": "GT-03",
+      "detected": true,
+      "detection_lag_days": 0
+    },
+    {
+      "anomaly_id": "GT-04",
+      "detected": true,
+      "detection_lag_days": 0
+    },
+    {
+      "anomaly_id": "GT-05",
+      "detected": true,
+      "detection_lag_days": 0
+    },
+    {
+      "anomaly_id": "GT-06",
+      "detected": true,
+      "detection_lag_days": 0
+    }
+  ]
+}

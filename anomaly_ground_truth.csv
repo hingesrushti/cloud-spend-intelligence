@@ -1,0 +1,7 @@
+anomaly_id,start,end,team,account_id,provider,category,multiplier,root_cause
+GT-01,2025-06-10,2025-06-13,Query Engine,aws-qe-prod,AWS,Compute,1.8,Autoscaler regression after release kept warehouse clusters scaled out
+GT-02,2025-12-22,2026-01-02,CI/CD & Dev Productivity,aws-cicd-dev,AWS,Compute,2.6,Load-test cluster left running over the holiday freeze
+GT-03,2026-03-05,2026-03-06,Observability,gcp-obs-prod,GCP,Observability,6.0,DEBUG-level logging enabled in production for a hotfix and not reverted
+GT-04,2026-08-11,2026-08-19,ML Training,aws-mlt-prod,AWS,AI Accelerators,2.4,Orphaned GPU training cluster after a failed job-scheduler handoff
+GT-05,2026-09-14,2026-09-20,Data Sharing,azure-ds-prod,Azure,Data Transfer,4.0,Misconfigured cross-region replication policy duplicating egress
+GT-06,2026-10-20,2026-10-25,Storage Layer,aws-sl-prod,AWS,Storage,1.7,Request storm from a retry loop in a lifecycle-management job

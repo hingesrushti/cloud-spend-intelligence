@@ -1,0 +1,4 @@
+event_id,start,end,team,cloud_provider,service_category,event_type,description
+EVT-01,2025-09-01,2025-09-30,Storage Layer,,Storage,Planned migration,Large customer data migration onto the storage layer (+25% stored data)
+EVT-02,2026-05-01,2026-05-31,AI Inference,Azure,,Region launch,AI Inference launched on Azure
+EVT-03,2026-02-01,2026-02-01,,,Compute,Commitment purchase,New compute savings plan / reserved capacity took effect

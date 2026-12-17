@@ -1,0 +1,65 @@
+{
+  "mode": "offline rules-based writer",
+  "grounding": {
+    "figures_checked": 47,
+    "unverified": [],
+    "grounding_score": 1.0
+  },
+  "calls": [
+    {
+      "turn": 0,
+      "tool": "get_quarter_scorecard",
+      "input": {},
+      "ms": 0,
+      "chars": 2082
+    },
+    {
+      "turn": 1,
+      "tool": "get_cost_drivers",
+      "input": {
+        "dimension": "Service Category"
+      },
+      "ms": 0,
+      "chars": 2603
+    },
+    {
+      "turn": 2,
+      "tool": "get_budget_variance",
+      "input": {},
+      "ms": 0,
+      "chars": 1821
+    },
+    {
+      "turn": 3,
+      "tool": "get_anomalies",
+      "input": {
+        "lookback_days": 120
+      },
+      "ms": 0,
+      "chars": 1322
+    },
+    {
+      "turn": 4,
+      "tool": "get_forecast",
+      "input": {},
+      "ms": 0,
+      "chars": 3621
+    },
+    {
+      "turn": 5,
+      "tool": "get_optimization_opportunities",
+      "input": {
+        "top_n": 8
+      },
+      "ms": 0,
+      "chars": 4096
+    },
+    {
+      "turn": 6,
+      "tool": "get_unit_economics",
+      "input": {},
+      "ms": 0,
+      "chars": 1626
+    }
+  ]
+}

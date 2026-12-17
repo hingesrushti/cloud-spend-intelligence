@@ -1,0 +1,12 @@
+team,team_code,eng_org,product_area,vp_owner,cost_center
+Query Engine,qe,Core Platform,Data Warehouse,"VP, Core Platform",CC-1010
+Storage Layer,sl,Core Platform,Data Lake & Storage,"VP, Core Platform",CC-1020
+Metadata Services,md,Core Platform,Data Warehouse,"VP, Core Platform",CC-1030
+Streaming Ingest,si,Core Platform,Data Lake & Storage,"VP, Core Platform",CC-1040
+ML Training,mlt,AI/ML Platform,AI/ML,"VP, AI/ML Platform",CC-2010
+AI Inference,aii,AI/ML Platform,AI/ML,"VP, AI/ML Platform",CC-2020
+Data Sharing,ds,Data Apps & Collaboration,Collaboration & Sharing,"VP, Data Apps",CC-3010
+Native Apps,na,Data Apps & Collaboration,Collaboration & Sharing,"VP, Data Apps",CC-3020
+Observability,obs,Infrastructure,Shared Infrastructure,"VP, Infrastructure",CC-4010
+CI/CD & Dev Productivity,cicd,Infrastructure,Shared Infrastructure,"VP, Infrastructure",CC-4020
+Security & Compliance,sec,Infrastructure,Shared Infrastructure,"VP, Infrastructure",CC-4030

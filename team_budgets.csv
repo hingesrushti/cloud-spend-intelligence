@@ -1,0 +1,298 @@
+budget_month,team,budget_usd
+2024-11-01,AI Inference,452000.0
+2024-11-01,CI/CD & Dev Productivity,630000.0
+2024-11-01,Data Sharing,1051000.0
+2024-11-01,ML Training,609000.0
+2024-11-01,Metadata Services,750000.0
+2024-11-01,Native Apps,537000.0
+2024-11-01,Observability,749000.0
+2024-11-01,Query Engine,3075000.0
+2024-11-01,Security & Compliance,344000.0
+2024-11-01,Storage Layer,2053000.0
+2024-11-01,Streaming Ingest,816000.0
+2024-12-01,AI Inference,474000.0
+2024-12-01,CI/CD & Dev Productivity,569000.0
+2024-12-01,Data Sharing,1077000.0
+2024-12-01,ML Training,641000.0
+2024-12-01,Metadata Services,762000.0
+2024-12-01,Native Apps,553000.0
+2024-12-01,Observability,766000.0
+2024-12-01,Query Engine,3137000.0
+2024-12-01,Security & Compliance,351000.0
+2024-12-01,Storage Layer,2151000.0
+2024-12-01,Streaming Ingest,838000.0
+2025-01-01,AI Inference,534000.0
+2025-01-01,CI/CD & Dev Productivity,668000.0
+2025-01-01,Data Sharing,1136000.0
+2025-01-01,ML Training,700000.0
+2025-01-01,Metadata Services,803000.0
+2025-01-01,Native Apps,589000.0
+2025-01-01,Observability,800000.0
+2025-01-01,Query Engine,3323000.0
+2025-01-01,Security & Compliance,365000.0
+2025-01-01,Storage Layer,2236000.0
+2025-01-01,Streaming Ingest,890000.0
+2025-02-01,AI Inference,488000.0
+2025-02-01,CI/CD & Dev Productivity,608000.0
+2025-02-01,Data Sharing,1004000.0
+2025-02-01,ML Training,666000.0
+2025-02-01,Metadata Services,731000.0
+2025-02-01,Native Apps,562000.0
+2025-02-01,Observability,688000.0
+2025-02-01,Query Engine,2891000.0
+2025-02-01,Security & Compliance,330000.0
+2025-02-01,Storage Layer,2214000.0
+2025-02-01,Streaming Ingest,848000.0
+2025-03-01,AI Inference,572000.0
+2025-03-01,CI/CD & Dev Productivity,669000.0
+2025-03-01,Data Sharing,1129000.0
+2025-03-01,ML Training,773000.0
+2025-03-01,Metadata Services,820000.0
+2025-03-01,Native Apps,638000.0
+2025-03-01,Observability,772000.0
+2025-03-01,Query Engine,3255000.0
+2025-03-01,Security & Compliance,368000.0
+2025-03-01,Storage Layer,2509000.0
+2025-03-01,Streaming Ingest,958000.0
+2025-04-01,AI Inference,597000.0
+2025-04-01,CI/CD & Dev Productivity,674000.0
+2025-04-01,Data Sharing,1125000.0
+2025-04-01,ML Training,794000.0
+2025-04-01,Metadata Services,812000.0
+2025-04-01,Native Apps,640000.0
+2025-04-01,Observability,763000.0
+2025-04-01,Query Engine,3241000.0
+2025-04-01,Security & Compliance,363000.0
+2025-04-01,Storage Layer,2499000.0
+2025-04-01,Streaming Ingest,959000.0
+2025-05-01,AI Inference,656000.0
+2025-05-01,CI/CD & Dev Productivity,698000.0
+2025-05-01,Data Sharing,1184000.0
+2025-05-01,ML Training,863000.0
+2025-05-01,Metadata Services,851000.0
+2025-05-01,Native Apps,679000.0
+2025-05-01,Observability,799000.0
+2025-05-01,Query Engine,3414000.0
+2025-05-01,Security & Compliance,379000.0
+2025-05-01,Storage Layer,2647000.0
+2025-05-01,Streaming Ingest,1014000.0
+2025-06-01,AI Inference,677000.0
+2025-06-01,CI/CD & Dev Productivity,681000.0
+2025-06-01,Data Sharing,1170000.0
+2025-06-01,ML Training,880000.0
+2025-06-01,Metadata Services,837000.0
+2025-06-01,Native Apps,676000.0
+2025-06-01,Observability,785000.0
+2025-06-01,Query Engine,3373000.0
+2025-06-01,Security & Compliance,371000.0
+2025-06-01,Storage Layer,2629000.0
+2025-06-01,Streaming Ingest,1007000.0
+2025-07-01,AI Inference,752000.0
+2025-07-01,CI/CD & Dev Productivity,728000.0
+2025-07-01,Data Sharing,1242000.0
+2025-07-01,ML Training,963000.0
+2025-07-01,Metadata Services,884000.0
+2025-07-01,Native Apps,723000.0
+2025-07-01,Observability,828000.0
+2025-07-01,Query Engine,3581000.0
+2025-07-01,Security & Compliance,390000.0
+2025-07-01,Storage Layer,2793000.0
+2025-07-01,Streaming Ingest,1073000.0
+2025-08-01,AI Inference,791000.0
+2025-08-01,CI/CD & Dev Productivity,715000.0
+2025-08-01,Data Sharing,1252000.0
+2025-08-01,ML Training,1006000.0
+2025-08-01,Metadata Services,888000.0
+2025-08-01,Native Apps,731000.0
+2025-08-01,Observability,833000.0
+2025-08-01,Query Engine,3578000.0
+2025-08-01,Security & Compliance,390000.0
+2025-08-01,Storage Layer,2850000.0
+2025-08-01,Streaming Ingest,1083000.0
+2025-09-01,AI Inference,826000.0
+2025-09-01,CI/CD & Dev Productivity,720000.0
+2025-09-01,Data Sharing,1247000.0
+2025-09-01,ML Training,1034000.0
+2025-09-01,Metadata Services,879000.0
+2025-09-01,Native Apps,733000.0
+2025-09-01,Observability,823000.0
+2025-09-01,Query Engine,3563000.0
+2025-09-01,Security & Compliance,384000.0
+2025-09-01,Storage Layer,3184000.0
+2025-09-01,Streaming Ingest,1083000.0
+2025-10-01,AI Inference,913000.0
+2025-10-01,CI/CD & Dev Productivity,757000.0
+2025-10-01,Data Sharing,1319000.0
+2025-10-01,ML Training,1128000.0
+2025-10-01,Metadata Services,925000.0
+2025-10-01,Native Apps,781000.0
+2025-10-01,Observability,866000.0
+2025-10-01,Query Engine,3768000.0
+2025-10-01,Security & Compliance,402000.0
+2025-10-01,Storage Layer,3500000.0
+2025-10-01,Streaming Ingest,1150000.0
+2025-11-01,AI Inference,932000.0
+2025-11-01,CI/CD & Dev Productivity,717000.0
+2025-11-01,Data Sharing,1292000.0
+2025-11-01,ML Training,1141000.0
+2025-11-01,Metadata Services,903000.0
+2025-11-01,Native Apps,772000.0
+2025-11-01,Observability,845000.0
+2025-11-01,Query Engine,3694000.0
+2025-11-01,Security & Compliance,392000.0
+2025-11-01,Storage Layer,3466000.0
+2025-11-01,Streaming Ingest,1132000.0
+2025-12-01,AI Inference,990000.0
+2025-12-01,CI/CD & Dev Productivity,671000.0
+2025-12-01,Data Sharing,1335000.0
+2025-12-01,ML Training,1210000.0
+2025-12-01,Metadata Services,925000.0
+2025-12-01,Native Apps,802000.0
+2025-12-01,Observability,870000.0
+2025-12-01,Query Engine,3797000.0
+2025-12-01,Security & Compliance,402000.0
+2025-12-01,Storage Layer,3648000.0
+2025-12-01,Streaming Ingest,1173000.0
+2026-01-01,AI Inference,1101000.0
+2026-01-01,CI/CD & Dev Productivity,761000.0
+2026-01-01,Data Sharing,1397000.0
+2026-01-01,ML Training,1313000.0
+2026-01-01,Metadata Services,966000.0
+2026-01-01,Native Apps,847000.0
+2026-01-01,Observability,903000.0
+2026-01-01,Query Engine,3992000.0
+2026-01-01,Security & Compliance,416000.0
+2026-01-01,Storage Layer,3776000.0
+2026-01-01,Streaming Ingest,1235000.0
+2026-02-01,AI Inference,922000.0
+2026-02-01,CI/CD & Dev Productivity,747000.0
+2026-02-01,Data Sharing,1307000.0
+2026-02-01,ML Training,1070000.0
+2026-02-01,Metadata Services,918000.0
+2026-02-01,Native Apps,743000.0
+2026-02-01,Observability,881000.0
+2026-02-01,Query Engine,3546000.0
+2026-02-01,Security & Compliance,394000.0
+2026-02-01,Storage Layer,3665000.0
+2026-02-01,Streaming Ingest,1166000.0
+2026-03-01,AI Inference,1087000.0
+2026-03-01,CI/CD & Dev Productivity,836000.0
+2026-03-01,Data Sharing,1477000.0
+2026-03-01,ML Training,1246000.0
+2026-03-01,Metadata Services,1032000.0
+2026-03-01,Native Apps,846000.0
+2026-03-01,Observability,990000.0
+2026-03-01,Query Engine,4008000.0
+2026-03-01,Security & Compliance,442000.0
+2026-03-01,Storage Layer,4160000.0
+2026-03-01,Streaming Ingest,1324000.0
+2026-04-01,AI Inference,1128000.0
+2026-04-01,CI/CD & Dev Productivity,829000.0
+2026-04-01,Data Sharing,1465000.0
+2026-04-01,ML Training,1276000.0
+2026-04-01,Metadata Services,1019000.0
+2026-04-01,Native Apps,846000.0
+2026-04-01,Observability,976000.0
+2026-04-01,Query Engine,3976000.0
+2026-04-01,Security & Compliance,434000.0
+2026-04-01,Storage Layer,4137000.0
+2026-04-01,Streaming Ingest,1319000.0
+2026-05-01,AI Inference,1423000.0
+2026-05-01,CI/CD & Dev Productivity,846000.0
+2026-05-01,Data Sharing,1536000.0
+2026-05-01,ML Training,1381000.0
+2026-05-01,Metadata Services,1064000.0
+2026-05-01,Native Apps,894000.0
+2026-05-01,Observability,1020000.0
+2026-05-01,Query Engine,4172000.0
+2026-05-01,Security & Compliance,452000.0
+2026-05-01,Storage Layer,4378000.0
+2026-05-01,Streaming Ingest,1390000.0
+2026-06-01,AI Inference,1482000.0
+2026-06-01,CI/CD & Dev Productivity,852000.0
+2026-06-01,Data Sharing,1530000.0
+2026-06-01,ML Training,1419000.0
+2026-06-01,Metadata Services,1054000.0
+2026-06-01,Native Apps,897000.0
+2026-06-01,Observability,1008000.0
+2026-06-01,Query Engine,4155000.0
+2026-06-01,Security & Compliance,445000.0
+2026-06-01,Storage Layer,4359000.0
+2026-06-01,Streaming Ingest,1390000.0
+2026-07-01,AI Inference,1637000.0
+2026-07-01,CI/CD & Dev Productivity,896000.0
+2026-07-01,Data Sharing,1618000.0
+2026-07-01,ML Training,1549000.0
+2026-07-01,Metadata Services,1109000.0
+2026-07-01,Native Apps,956000.0
+2026-07-01,Observability,1060000.0
+2026-07-01,Query Engine,4394000.0
+2026-07-01,Security & Compliance,467000.0
+2026-07-01,Storage Layer,4625000.0
+2026-07-01,Streaming Ingest,1476000.0
+2026-08-01,AI Inference,1733000.0
+2026-08-01,CI/CD & Dev Productivity,881000.0
+2026-08-01,Data Sharing,1640000.0
+2026-08-01,ML Training,1623000.0
+2026-08-01,Metadata Services,1121000.0
+2026-08-01,Native Apps,978000.0
+2026-08-01,Observability,1071000.0
+2026-08-01,Query Engine,4458000.0
+2026-08-01,Security & Compliance,470000.0
+2026-08-01,Storage Layer,4737000.0
+2026-08-01,Streaming Ingest,1505000.0
+2026-09-01,AI Inference,1805000.0
+2026-09-01,CI/CD & Dev Productivity,887000.0
+2026-09-01,Data Sharing,1634000.0
+2026-09-01,ML Training,1667000.0
+2026-09-01,Metadata Services,1110000.0
+2026-09-01,Native Apps,981000.0
+2026-09-01,Observability,1059000.0
+2026-09-01,Query Engine,4440000.0
+2026-09-01,Security & Compliance,463000.0
+2026-09-01,Storage Layer,4716000.0
+2026-09-01,Streaming Ingest,1505000.0
+2026-10-01,AI Inference,1984000.0
+2026-10-01,CI/CD & Dev Productivity,919000.0
+2026-10-01,Data Sharing,1721000.0
+2026-10-01,ML Training,1812000.0
+2026-10-01,Metadata Services,1164000.0
+2026-10-01,Native Apps,1042000.0
+2026-10-01,Observability,1110000.0
+2026-10-01,Query Engine,4677000.0
+2026-10-01,Security & Compliance,484000.0
+2026-10-01,Storage Layer,4998000.0
+2026-10-01,Streaming Ingest,1592000.0
+2026-11-01,AI Inference,2046000.0
+2026-11-01,CI/CD & Dev Productivity,897000.0
+2026-11-01,Data Sharing,1700000.0
+2026-11-01,ML Training,1848000.0
+2026-11-01,Metadata Services,1144000.0
+2026-11-01,Native Apps,1037000.0
+2026-11-01,Observability,1090000.0
+2026-11-01,Query Engine,4622000.0
+2026-11-01,Security & Compliance,474000.0
+2026-11-01,Storage Layer,4963000.0
+2026-11-01,Streaming Ingest,1580000.0
+2026-12-01,AI Inference,2169000.0
+2026-12-01,CI/CD & Dev Productivity,828000.0
+2026-12-01,Data Sharing,1749000.0
+2026-12-01,ML Training,1953000.0
+2026-12-01,Metadata Services,1167000.0
+2026-12-01,Native Apps,1073000.0
+2026-12-01,Observability,1119000.0
+2026-12-01,Query Engine,4731000.0
+2026-12-01,Security & Compliance,486000.0
+2026-12-01,Storage Layer,5217000.0
+2026-12-01,Streaming Ingest,1631000.0
+2027-01-01,AI Inference,2390000.0
+2027-01-01,CI/CD & Dev Productivity,924000.0
+2027-01-01,Data Sharing,1823000.0
+2027-01-01,ML Training,2112000.0
+2027-01-01,Metadata Services,1215000.0
+2027-01-01,Native Apps,1130000.0
+2027-01-01,Observability,1158000.0
+2027-01-01,Query Engine,4955000.0
+2027-01-01,Security & Compliance,501000.0
+2027-01-01,Storage Layer,5393000.0
+2027-01-01,Streaming Ingest,1710000.0

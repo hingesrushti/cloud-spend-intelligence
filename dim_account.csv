@@ -1,0 +1,47 @@
+account_id,account_name,cloud_provider,region,environment,team,launch_date
+aws-qe-prod,Query Engine - AWS Prod,AWS,us-west-2,prod,Query Engine,2024-11-01
+azure-qe-prod,Query Engine - Azure Prod,Azure,eastus2,prod,Query Engine,2024-11-01
+gcp-qe-prod,Query Engine - GCP Prod,GCP,us-central1,prod,Query Engine,2024-11-01
+aws-qe-dev,Query Engine - AWS Dev,AWS,us-west-2,dev,Query Engine,2024-11-01
+aws-qe-staging,Query Engine - AWS Staging,AWS,us-west-2,staging,Query Engine,2024-11-01
+aws-sl-prod,Storage Layer - AWS Prod,AWS,us-east-1,prod,Storage Layer,2024-11-01
+azure-sl-prod,Storage Layer - Azure Prod,Azure,eastus2,prod,Storage Layer,2024-11-01
+gcp-sl-prod,Storage Layer - GCP Prod,GCP,us-central1,prod,Storage Layer,2024-11-01
+aws-sl-dev,Storage Layer - AWS Dev,AWS,us-west-2,dev,Storage Layer,2024-11-01
+aws-sl-staging,Storage Layer - AWS Staging,AWS,us-west-2,staging,Storage Layer,2024-11-01
+aws-md-prod,Metadata Services - AWS Prod,AWS,us-east-1,prod,Metadata Services,2024-11-01
+azure-md-prod,Metadata Services - Azure Prod,Azure,eastus2,prod,Metadata Services,2024-11-01
+gcp-md-prod,Metadata Services - GCP Prod,GCP,us-central1,prod,Metadata Services,2024-11-01
+aws-md-dev,Metadata Services - AWS Dev,AWS,us-west-2,dev,Metadata Services,2024-11-01
+aws-md-staging,Metadata Services - AWS Staging,AWS,us-west-2,staging,Metadata Services,2024-11-01
+aws-si-prod,Streaming Ingest - AWS Prod,AWS,us-west-2,prod,Streaming Ingest,2024-11-01
+azure-si-prod,Streaming Ingest - Azure Prod,Azure,eastus2,prod,Streaming Ingest,2024-11-01
+gcp-si-prod,Streaming Ingest - GCP Prod,GCP,us-central1,prod,Streaming Ingest,2024-11-01
+aws-si-dev,Streaming Ingest - AWS Dev,AWS,us-west-2,dev,Streaming Ingest,2024-11-01
+aws-si-staging,Streaming Ingest - AWS Staging,AWS,us-west-2,staging,Streaming Ingest,2024-11-01
+aws-mlt-prod,ML Training - AWS Prod,AWS,us-west-2,prod,ML Training,2024-11-01
+gcp-mlt-prod,ML Training - GCP Prod,GCP,us-central1,prod,ML Training,2024-11-01
+aws-mlt-dev,ML Training - AWS Dev,AWS,us-west-2,dev,ML Training,2024-11-01
+aws-aii-prod,AI Inference - AWS Prod,AWS,us-west-2,prod,AI Inference,2024-11-01
+azure-aii-prod,AI Inference - Azure Prod,Azure,eastus2,prod,AI Inference,2026-05-01
+aws-aii-dev,AI Inference - AWS Dev,AWS,us-west-2,dev,AI Inference,2024-11-01
+aws-aii-staging,AI Inference - AWS Staging,AWS,us-west-2,staging,AI Inference,2024-11-01
+aws-ds-prod,Data Sharing - AWS Prod,AWS,us-west-2,prod,Data Sharing,2024-11-01
+azure-ds-prod,Data Sharing - Azure Prod,Azure,eastus2,prod,Data Sharing,2024-11-01
+gcp-ds-prod,Data Sharing - GCP Prod,GCP,us-central1,prod,Data Sharing,2024-11-01
+aws-ds-dev,Data Sharing - AWS Dev,AWS,us-west-2,dev,Data Sharing,2024-11-01
+aws-ds-staging,Data Sharing - AWS Staging,AWS,us-west-2,staging,Data Sharing,2024-11-01
+aws-na-prod,Native Apps - AWS Prod,AWS,us-east-1,prod,Native Apps,2024-11-01
+azure-na-prod,Native Apps - Azure Prod,Azure,eastus2,prod,Native Apps,2024-11-01
+gcp-na-prod,Native Apps - GCP Prod,GCP,us-central1,prod,Native Apps,2024-11-01
+aws-na-dev,Native Apps - AWS Dev,AWS,us-west-2,dev,Native Apps,2024-11-01
+aws-na-staging,Native Apps - AWS Staging,AWS,us-west-2,staging,Native Apps,2024-11-01
+aws-obs-prod,Observability - AWS Prod,AWS,us-west-2,prod,Observability,2024-11-01
+azure-obs-prod,Observability - Azure Prod,Azure,eastus2,prod,Observability,2024-11-01
+gcp-obs-prod,Observability - GCP Prod,GCP,us-central1,prod,Observability,2024-11-01
+aws-obs-dev,Observability - AWS Dev,AWS,us-west-2,dev,Observability,2024-11-01
+aws-cicd-dev,CI/CD & Dev Productivity - AWS Dev,AWS,us-west-2,dev,CI/CD & Dev Productivity,2024-11-01
+aws-cicd-staging,CI/CD & Dev Productivity - AWS Staging,AWS,us-west-2,staging,CI/CD & Dev Productivity,2024-11-01
+aws-sec-prod,Security & Compliance - AWS Prod,AWS,us-east-1,prod,Security & Compliance,2024-11-01
+azure-sec-prod,Security & Compliance - Azure Prod,Azure,eastus2,prod,Security & Compliance,2024-11-01
+aws-sec-dev,Security & Compliance - AWS Dev,AWS,us-west-2,dev,Security & Compliance,2024-11-01

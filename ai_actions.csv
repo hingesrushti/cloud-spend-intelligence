@@ -1,0 +1,7 @@
+fiscal_quarter_label,action,owner,est_annual_savings_usd,due
+FY2027-Q3,Re-forecast the AI/ML budget for FY2027-Q4 or approve the overrun before quarter-end,Product Finance + AI/ML leadership,,30 days
+FY2027-Q3,Terminate the 22 idle resources after owner confirmation,Engineering cost owners,5269809.0,30 days
+FY2027-Q3,Rightsizing sprint on the 71 flagged instances,Engineering cost owners,11515281.0,60 days
+FY2027-Q3,"After cleanup, buy 1-year commitments sized to the steady on-demand floor",Procurement,9521144.0,90 days
+FY2027-Q3,Schedule dev and staging compute to business hours,Platform engineering,8521519.0,30 days
+FY2027-Q3,Post-incident reviews for recent anomalies and budget alerts on GPU and egress spend,Affected teams + FinOps,,30 days

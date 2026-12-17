@@ -1,0 +1,35 @@
+{
+  "production_model": "log_linear",
+  "backtest_folds": [
+    "2025-10-31",
+    "2026-01-31",
+    "2026-04-30",
+    "2026-07-31"
+  ],
+  "mean_quarterly_ape_total": {
+    "log_linear": 0.0118,
+    "holt_winters": 0.02,
+    "run_rate": 0.0592
+  },
+  "mean_by_area": {
+    "qtr_ape": {
+      "holt_winters": 0.0225,
+      "log_linear": 0.0182,
+      "run_rate": 0.0605
+    },
+    "daily_mape": {
+      "holt_winters": 0.0269,
+      "log_linear": 0.0273,
+      "run_rate": 0.0867
+    }
+  },
+  "improvement_vs_run_rate_pct_points": 4.73,
+  "monthly_log_error_sigma": {
+    "AI/ML": 0.038,
+    "Collaboration & Sharing": 0.01,
+    "Data Lake & Storage": 0.03,
+    "Data Warehouse": 0.01,
+    "Shared Infrastructure": 0.01,
+    "All Product Areas": 0.01
+  }
+}
