@@ -1,0 +1,10 @@
+pandas>=2.2
+numpy>=1.26
+scikit-learn>=1.4
+statsmodels>=0.14
+duckdb>=1.0
+streamlit>=1.40
+altair>=5
+pytest>=8
+# optional: LLM mode for the insight agent and the "Ask the data" tab
+anthropic>=0.40
