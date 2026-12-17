@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Secrets (API keys go in environment variables or .env, never in git)
+.env
+
+# Local warehouse, rebuilt by the pipeline
+data/warehouse.duckdb
+data/warehouse.duckdb.wal
+
+# Large generated files (20-53 MB). Recreate in ~15 s with:  python src/run_pipeline.py
+data/raw/cloud_billing_line_items.csv
+data/marts/fct_daily_spend.csv
+data/marts/ml_anomaly_scores.csv
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Tableau temp files
+~*.twb
+~*.twbx
+*.twbr

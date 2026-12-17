@@ -1,0 +1,23 @@
+# Rebuilds the whole project from scratch and runs the tests on every push,
+# so the green check on GitHub proves the pipeline works end to end.
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  pipeline-and-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+      - name: Run pipeline (offline agent, no API key needed)
+        run: python src/run_pipeline.py
+      - name: Run tests
+        run: pytest -q
